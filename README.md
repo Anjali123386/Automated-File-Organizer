@@ -62,3 +62,10 @@ test_files/
 └── Audio/
     └── song.mp3
 ```
+## Internship Details
+
+- **Organization:** Codtech IT Solutions Pvt. Ltd.
+- **Internship Domain:** Python Programming
+- **Internship ID:** CIS588
+- **Project Name:** Automated File Organizer
+- **Project Type:** Internship Project
